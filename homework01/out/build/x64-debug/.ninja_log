@@ -1,0 +1,19 @@
+# ninja log v7
+6	186	8185203616387761	build.ninja	81a6f66c27135da8
+6	186	8185203616249580	C:/TOPCollege-SysNet-master/out/build/x64-debug/cmake_install.cmake	81a6f66c27135da8
+6	186	8185203616332625	C:/TOPCollege-SysNet-master/out/build/x64-debug/client_server/cmake_install.cmake	81a6f66c27135da8
+44	908	8185201528450088	client_server/CMakeFiles/server.dir/server.cpp.obj	f3c4f157b8360ca9
+33	1029	8185201528349777	client_server/CMakeFiles/network_lib.dir/tcp_client.cpp.obj	aa739191f33775e5
+38	1095	8185201528394968	client_server/CMakeFiles/network_lib.dir/tcp_server.cpp.obj	f15a23287db094aa
+23	832	8185201588523968	client_server/CMakeFiles/client.dir/client.cpp.obj	38c575580276b0d0
+17	202	8185203616387761	build.ninja	81a6f66c27135da8
+17	202	8185203616387761	C:/TOPCollege-SysNet-master/out/build/x64-debug/cmake_install.cmake	81a6f66c27135da8
+17	202	8185203616387761	C:/TOPCollege-SysNet-master/out/build/x64-debug/client_server/cmake_install.cmake	81a6f66c27135da8
+33	927	8185203617630396	client_server/CMakeFiles/network_lib.dir/tcp_client.cpp.obj	6fe430f3eb15b91f
+39	939	8185203617685654	client_server/CMakeFiles/network_lib.dir/tcp_server.cpp.obj	dbae264784f0fb5f
+44	1017	8185203617735750	client_server/CMakeFiles/server.dir/server.cpp.obj	36b76b2d9a4dde5a
+28	1075	8185203617580389	client_server/CMakeFiles/network_lib.dir/tcp_socket.cpp.obj	55c1fac3cf7b0fc0
+1075	1193	8185203628055675	C:/TOPCollege-SysNet-master/lib/network_lib.lib	5464716d2438a675
+1193	1738	8185203629238868	C:/TOPCollege-SysNet-master/bin/server.exe	963138744e19a3cd
+20	835	8185203673479309	client_server/CMakeFiles/client.dir/client.cpp.obj	c27053d96c6532d4
+836	1361	8185203681638461	C:/TOPCollege-SysNet-master/bin/client.exe	47347f7a1912d822
