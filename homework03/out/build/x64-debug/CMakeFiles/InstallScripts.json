@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/TOPCollege-SysNet-serialization/out/build/x64-debug/cmake_install.cmake",
+		"C:/TOPCollege-SysNet-serialization/out/build/x64-debug/client_server/cmake_install.cmake",
+		"C:/TOPCollege-SysNet-serialization/out/build/x64-debug/serialization/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

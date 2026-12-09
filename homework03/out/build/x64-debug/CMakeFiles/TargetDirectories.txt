@@ -1,0 +1,10 @@
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/client_server/CMakeFiles/server.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/client_server/CMakeFiles/client.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/client_server/CMakeFiles/edit_cache.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/client_server/CMakeFiles/rebuild_cache.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/serialization/CMakeFiles/server_serialization.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/serialization/CMakeFiles/client_serialization.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/serialization/CMakeFiles/edit_cache.dir
+C:/TOPCollege-SysNet-serialization/out/build/x64-debug/serialization/CMakeFiles/rebuild_cache.dir

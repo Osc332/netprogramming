@@ -1,0 +1,5 @@
+# ninja log v7
+12	1398	8185191292553577	serialization/CMakeFiles/server_serialization.dir/server.cpp.obj	29cec491404388ef
+1427	1806	8185191306691864	C:/TOPCollege-SysNet-serialization/bin/server_serialization.exe	e1e665f15ac5d8a5
+22	1374	8185191356967211	serialization/CMakeFiles/client_serialization.dir/client.cpp.obj	12bacafe55221fda
+1376	2553	8185191370508818	C:/TOPCollege-SysNet-serialization/bin/client_serialization.exe	bb2949306657c5d3
