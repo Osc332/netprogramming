@@ -1,0 +1,9 @@
+# ninja log v7
+10	881	8185149472699339	CMakeFiles/rps_server.dir/rps_server.cpp.obj	b757c2c0c6c95b0e
+905	1208	8185149481655284	rps_server.exe	817c5b1ffb8c3553
+19	882	8185149672813462	CMakeFiles/rps_client.dir/rps_client.cpp.obj	d6e9344e98222ba4
+885	1288	8185149681469657	rps_client.exe	43d4ec7e90addcf4
+12	941	8185153677320798	CMakeFiles/rps_client.dir/rps_client.cpp.obj	d6e9344e98222ba4
+943	1118	8185153686633558	rps_client.exe	43d4ec7e90addcf4
+22	939	8185153717632529	CMakeFiles/rps_server.dir/rps_server.cpp.obj	b757c2c0c6c95b0e
+941	1114	8185153726821494	rps_server.exe	817c5b1ffb8c3553
